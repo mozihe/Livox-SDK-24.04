@@ -6,7 +6,7 @@ Livox SDK 是为 Livox 公司旗下所有产品设计的软件开发套件。它
 Livox SDK 包括了 Livox SDK 通信协议，Livox SDK 内核，Livox SDK 应用接口，Windows/Linux 示例以及 ROS 示例。
 
 ## 前置依赖
-* Ubuntu 14.04/Ubuntu 16.04/Ubuntu 18.04, x86 和 ARM (Nvidia TX2)
+* Ubuntu 14.04/Ubuntu 16.04/Ubuntu 18.04/Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04, x86 和 ARM (Nvidia TX2)
 * Windows 7/10, Visual Studio 2015 Update3/2017/2019
 * C++11 编译器
 
@@ -29,8 +29,8 @@ Livox LiDAR 传感器可以直接连接主机或者通过 Livox Hub 连接到主
 Livox SDK 应用接口提供了一系列 C 风格的接口，可以很方便地集成进 C/C++ 程序。请查阅 [Livox SDK API Reference](https://livox-sdk.github.io/Livox-SDK-Doc/) 获取更多信息。
 
 ## 4.1 安装
-以下将介绍 Ubuntu 18.04/16.04/14.04 LTS 系统、 Windows 7/10 系统和 ARM-Linux 交叉编译的安装过程. 对于 Ubuntu 18.04/16.04/14.04 32-bit LTS 和 Mac 系统, 您可以查阅 [Livox-SDK wiki](https://github.com/Livox-SDK/Livox-SDK/wiki)。
-### 4.1.1 Ubuntu 18.04/16.04/14.04 LTS
+以下将介绍 Ubuntu 14.04/Ubuntu 16.04/Ubuntu 18.04/Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04 LTS 系统、 Windows 7/10 系统和 ARM-Linux 交叉编译的安装过程. 对于 Ubuntu 14.04/Ubuntu 16.04/Ubuntu 18.04/Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04 32-bit LTS 和 Mac 系统, 您可以查阅 [Livox-SDK wiki](https://github.com/Livox-SDK/Livox-SDK/wiki)。
+### 4.1.1 Ubuntu 14.04/Ubuntu 16.04/Ubuntu 18.04/Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04 LTS
 #### 依赖
 Livox SDK 依赖于 cmake 。你可以通过 apt 工具安装这些依赖包 :
 ```
@@ -147,7 +147,7 @@ Livox SDK 中提供了两种类型的示例 : Sample/Lidar 和 Sample/Hub, 分�
 
 ![](doc/images/sample.png)
 
-### 4.2.1 Ubuntu 18.04/16.04 /14.04 LTS
+### 4.2.1 Ubuntu 14.04/Ubuntu 16.04/Ubuntu 18.04/Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04
 对于 Ubuntu 18.04/16.04/14.04 LTS 系统，如果直接连接 Livox LiDAR，则运行 *lidar_sample* ：
 ```
 cd sample/lidar && ./lidar_sample
